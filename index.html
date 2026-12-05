@@ -67,7 +67,7 @@
     /* ── LAYOUT ── */
     section {
       position: relative; z-index: 1;
-      padding: 7rem 4rem;
+      padding: 4.5rem 4rem;
       max-width: 1200px; margin: 0 auto;
     }
 
@@ -111,30 +111,29 @@
 
     /* ── HERO ── */
     #hero {
-      min-height: 100vh;
-      display: grid; grid-template-columns: 1fr 1fr;
-      align-items: center; gap: 5rem;
-      padding-top: 9rem; padding-bottom: 4rem;
+      display: grid; grid-template-columns: 1fr auto;
+      align-items: center; gap: 3.5rem;
+      padding-top: 7rem; padding-bottom: 3rem;
       max-width: 1200px; margin: 0 auto;
       padding-left: 4rem; padding-right: 4rem;
     }
-    .hero-text .eyebrow { font-family: var(--font-mono); font-size: .76rem; letter-spacing: .22em; text-transform: uppercase; color: var(--teal); margin-bottom: 1.5rem; opacity:0; animation: fadeUp .7s .2s forwards; }
-    .hero-text h1 { font-family: var(--font-serif); font-size: clamp(3rem,6vw,5.5rem); line-height: 1.0; font-weight: 400; margin-bottom: 1.5rem; opacity:0; animation: fadeUp .7s .35s forwards; }
+    .hero-text .eyebrow { font-family: var(--font-mono); font-size: .76rem; letter-spacing: .22em; text-transform: uppercase; color: var(--teal); margin-bottom: 1rem; opacity:0; animation: fadeUp .7s .2s forwards; }
+    .hero-text h1 { font-family: var(--font-serif); font-size: clamp(2.6rem,5vw,4.25rem); line-height: 1.05; font-weight: 400; margin-bottom: 1rem; opacity:0; animation: fadeUp .7s .35s forwards; }
     .hero-text h1 em { font-style: italic; color: var(--teal); }
-    .hero-text .tagline { font-size: 1rem; color: var(--text-muted); max-width: 38ch; margin-bottom: 2.5rem; border-left: 2px solid var(--teal); padding-left: 1.25rem; opacity:0; animation: fadeUp .7s .5s forwards; }
+    .hero-text .tagline { font-size: 1rem; color: var(--text-muted); max-width: 52ch; margin-bottom: 1.5rem; border-left: 2px solid var(--teal); padding-left: 1.25rem; opacity:0; animation: fadeUp .7s .5s forwards; }
     .hero-ctas { display:flex; gap:1rem; flex-wrap:wrap; opacity:0; animation: fadeUp .7s .65s forwards; }
-    .hero-stats { display:flex; gap:2.5rem; margin-top:2.5rem; padding-top:2rem; border-top:1px solid var(--border); opacity:0; animation: fadeUp .7s .8s forwards; flex-wrap:wrap; }
+    .hero-stats { display:flex; gap:2.25rem; margin-top:1.75rem; padding-top:1.4rem; border-top:1px solid var(--border); opacity:0; animation: fadeUp .7s .8s forwards; flex-wrap:wrap; }
     .hero-stats .stat .num { font-family: var(--font-serif); font-size: 1.9rem; color: var(--teal); }
     .hero-stats .stat .lbl { font-size: .74rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: .1em; }
     .hero-image { display:flex; justify-content:center; opacity:0; animation: fadeIn .9s .4s forwards; }
-    .hero-image .photo-wrap { position:relative; width:340px; }
+    .hero-image .photo-wrap { position:relative; width:230px; }
     .hero-image .photo-wrap::before { content:''; position:absolute; inset:-8px; border:1px solid var(--border); border-radius:2px; z-index:-1; }
     .hero-image .photo-wrap::after { content:''; position:absolute; bottom:-16px; right:-16px; width:60%; height:60%; background:linear-gradient(135deg,var(--teal) 0%,transparent 60%); opacity:.12; z-index:-1; }
-    .hero-image img { width:100%; border-radius:2px; filter:grayscale(10%); object-fit:cover; aspect-ratio:3/4; }
+    .hero-image img { width:100%; border-radius:2px; filter:grayscale(10%); object-fit:cover; aspect-ratio:4/5; }
 
     /* ── DIFFERENTIAL ── */
     #differential { border-top: 1px solid var(--border); background: linear-gradient(180deg, rgba(0,194,168,.03) 0%, transparent 100%); }
-    .diff-grid { display:grid; grid-template-columns: repeat(3,1fr); gap:1.5rem; margin-top:3rem; }
+    .diff-grid { display:grid; grid-template-columns: repeat(3,1fr); gap:1.5rem; margin-top:2rem; }
     .diff-card {
       background: var(--card-bg); border: 1px solid var(--border); border-radius:4px;
       padding: 2rem 1.75rem;
@@ -150,10 +149,10 @@
 
     /* ── EXPERIENCE ── */
     #experience { border-top: 1px solid var(--border); }
-    .exp-timeline { margin-top:3rem; display:flex; flex-direction:column; gap:0; }
+    .exp-timeline { margin-top:2rem; display:flex; flex-direction:column; gap:0; }
     .exp-item {
       display: grid; grid-template-columns: 220px 1fr;
-      gap: 2.5rem; padding: 2.5rem 0;
+      gap: 2.5rem; padding: 1.75rem 0;
       border-bottom: 1px solid var(--border);
       position: relative;
     }
@@ -179,7 +178,7 @@
 
     /* ── SKILLS ── */
     #skills { border-top: 1px solid var(--border); }
-    .skills-outer { display:grid; grid-template-columns:1fr 1fr; gap:4rem; margin-top:3rem; }
+    .skills-outer { display:grid; grid-template-columns:1fr 1fr; gap:4rem; margin-top:2rem; }
     .skill-col h4 { font-family:var(--font-mono); font-size:.7rem; letter-spacing:.18em; text-transform:uppercase; color:var(--text-muted); margin-bottom:1.5rem; padding-bottom:.5rem; border-bottom:1px solid var(--border); }
     .skill-bars { display:flex; flex-direction:column; gap:1.6rem; margin-bottom:2.5rem; }
     .skill-item .skill-header { display:flex; justify-content:space-between; margin-bottom:.45rem; font-size:.84rem; }
@@ -201,7 +200,7 @@
       display: grid; grid-template-columns: 1fr 1fr;
       gap: 4rem; align-items: center;
       background: var(--card-bg); border:1px solid var(--border); border-radius:4px;
-      padding: 3rem; margin-bottom: 2rem;
+      padding: 2.25rem; margin-bottom: 1.5rem;
       position: relative; overflow: hidden;
       transition: border-color .3s;
     }
@@ -225,7 +224,7 @@
 
     /* ── ADVOCACY ── */
     #advocacy { border-top: 1px solid var(--border); }
-    .advocacy-wrap { display:grid; grid-template-columns:1fr 1fr; gap:4rem; margin-top:3rem; align-items:start; }
+    .advocacy-wrap { display:grid; grid-template-columns:1fr 1fr; gap:4rem; margin-top:2rem; align-items:start; }
     .advocacy-text p { color:var(--text-muted); font-size:.92rem; margin-bottom:1.25rem; }
     .impact-grid { display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-top:2rem; }
     .impact-num { background:var(--card-bg); border:1px solid var(--border); border-radius:4px; padding:1.1rem; text-align:center; transition:border-color .2s; }
@@ -236,7 +235,7 @@
 
     /* ── AWARDS ── */
     #awards { border-top: 1px solid var(--border); }
-    .awards-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem; margin-top:3rem; }
+    .awards-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem; margin-top:2rem; }
     .award-card { background:var(--card-bg); border:1px solid var(--border); border-radius:4px; padding:2rem 1.75rem; text-align:center; transition:border-color .3s, transform .3s; }
     .award-card:hover { border-color:var(--gold); transform:translateY(-4px); }
     .award-card .award-year { font-family:var(--font-mono); font-size:.76rem; color:var(--teal); letter-spacing:.12em; margin-bottom:.5rem; }
@@ -246,7 +245,7 @@
 
     /* ── ABOUT / EDU ── */
     #about { border-top: 1px solid var(--border); }
-    .about-grid { display:grid; grid-template-columns:1fr 1.4fr; gap:5rem; align-items:start; margin-top:3rem; }
+    .about-grid { display:grid; grid-template-columns:1fr 1.4fr; gap:5rem; align-items:start; margin-top:2rem; }
     .about-left p { color:var(--text-muted); font-size:.93rem; margin-bottom:1.2rem; }
     .about-left .quote-block { margin-top:2rem; border-left:3px solid var(--teal); padding:1rem 1.5rem; background:var(--card-bg); border-radius:0 4px 4px 0; }
     .about-left .quote-block p { color:var(--text); font-family:var(--font-serif); font-style:italic; font-size:1.05rem; margin:0; }
@@ -272,7 +271,7 @@
     .country-note  { font-size:.72rem; color:var(--teal); font-family:var(--font-mono); letter-spacing:.05em; }
 
     /* ── CONTACT ── */
-    #contact { border-top: 1px solid var(--border); text-align:center; padding-bottom:6rem; }
+    #contact { border-top: 1px solid var(--border); text-align:center; padding-bottom:4rem; }
     #contact h2 { font-size: clamp(2.5rem,5vw,4rem); }
     #contact .sub { color:var(--text-muted); font-size:.93rem; max-width:48ch; margin:1rem auto 2.5rem; }
     .contact-links { display:flex; justify-content:center; flex-wrap:wrap; gap:1.25rem; margin-top:2.5rem; }
@@ -286,12 +285,13 @@
     @media (max-width:960px) {
       nav { padding:1rem 1.5rem; }
       nav ul { gap:1.25rem; }
-      #hero { grid-template-columns:1fr; text-align:center; padding:8rem 1.5rem 4rem; gap:3rem; }
+      #hero { grid-template-columns:1fr; text-align:center; padding:6rem 1.5rem 2.5rem; gap:1.5rem; }
       .hero-text .tagline { margin:0 auto 2.5rem; }
       .hero-ctas, .hero-stats { justify-content:center; }
+      .hero-stats { display:grid; grid-template-columns:1fr 1fr; gap:1.25rem; }
       .hero-image { order:-1; }
-      .hero-image .photo-wrap { width:200px; }
-      section { padding:4rem 1.5rem; }
+      .hero-image .photo-wrap { width:130px; }
+      section { padding:3rem 1.5rem; }
       .diff-grid, .awards-grid { grid-template-columns:1fr; }
       .about-grid, .skills-outer, .advocacy-wrap { grid-template-columns:1fr; gap:2.5rem; }
       .project-full { grid-template-columns:1fr; gap:2rem; }
@@ -321,7 +321,7 @@
 <div id="hero">
   <div class="hero-text">
     <p class="eyebrow">Technologist · Data Scientist · London, UK</p>
-    <h1>Phirtia<br/><em>Silva</em></h1>
+    <h1>Phirtia <em>Silva</em></h1>
     <p class="tagline">"Using data as a tool for social justice and evidence-based change."</p>
     <div class="hero-ctas">
       <a href="#projects" class="btn btn-primary">View Projects</a>
@@ -329,11 +329,11 @@
     </div>
     <div class="hero-stats">
       <div class="stat">
-        <div class="num">8+</div>
-        <div class="lbl">Years of<br/>Applied Research</div>
+        <div class="num">9+</div>
+        <div class="lbl">Years in Data Consultancy<br/>&amp; Applied Research</div>
       </div>
       <div class="stat">
-        <div class="num">3+</div>
+        <div class="num">4+</div>
         <div class="lbl">Years in<br/>Data Science</div>
       </div>
       <div class="stat">
@@ -450,7 +450,7 @@
   <h2>Background &amp; Education</h2>
   <div class="about-grid">
     <div class="about-left reveal">
-      <p>I am a technologist and data scientist who combines rigorous modelling, interdisciplinary methodologies, and deep contextual understanding of policy and social development. After 8 years in applied research, I have built machine learning models, geospatial analyses, production data pipelines, and evidence-based reports for governments, NGOs, and global research firms across Brazil, Latin America, and the UK.</p>
+      <p>I am a technologist and data scientist who combines rigorous modelling, interdisciplinary methodologies, and deep contextual understanding of policy and social development. After 9+ years in applied research and data consultancy, I have built machine learning models, geospatial analyses, production data pipelines, and evidence-based reports for governments, NGOs, and global research firms across Brazil, Latin America, and the UK.</p>
       <p>My path, from ethnographic fieldwork in Brazilian favelas and refugee communities, through electoral survey coordination, to building production ML systems in London, shapes everything about how I approach data: with technical rigour and human proximity in equal measure.</p>
       <div class="quote-block">
         <p>"Using data as a tool for social justice and evidence-based change."</p>
@@ -690,7 +690,7 @@
   <h2>Selected Work</h2>
 
   <!-- Project 1: Large-Scale Pipelines -->
-  <div class="project-full reveal" style="margin-top:3rem;">
+  <div class="project-full reveal" style="margin-top:2rem;">
     <div class="proj-img">
       <!-- src="assets/project-pipelines.png" -->
       <img src="assets/project-pipelines.png" alt="Large-Scale NLP Pipeline" />
@@ -833,7 +833,7 @@
   <h2>My Differential</h2>
   <p style="color:var(--text-muted);max-width:65ch;margin-bottom:0;font-size:.95rem;">I sit at the intersection of three worlds that rarely overlap: advanced engineering, rigorous social science, and deep fieldwork with vulnerable communities. That combination shapes everything I build.</p>
 
-  <div class="diff-grid" style="margin-top:3rem;">
+  <div class="diff-grid" style="margin-top:2rem;">
     <div class="diff-card reveal">
       <div class="diff-icon">🔬</div>
       <h4>Interdisciplinary Foundation</h4>
