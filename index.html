@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Phirtia Silva · Data Scientist</title>
+  <title>Phirtia Silva · Technologist &amp; Data Scientist</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
@@ -166,6 +166,16 @@
     .exp-content .exp-context { font-size:.82rem; color:var(--teal); margin-bottom:.75rem; font-style:italic; }
     .exp-content p { font-size:.88rem; color:var(--text-muted); margin-bottom:1rem; line-height:1.65; }
     .exp-content .exp-tags { margin-top:.75rem; }
+    .exp-content .exp-title.second { margin-top:1.75rem; }
+    .exp-title .role-dates { font-family: var(--font-mono); font-size:.7rem; color:var(--teal); letter-spacing:.08em; margin-left:.9rem; white-space:nowrap; }
+
+    /* ── PUBLICATIONS ── */
+    .pub-list { list-style:none; display:grid; gap:1rem; }
+    .pub-item { display:grid; grid-template-columns:64px 1fr; gap:1.25rem; background:var(--card-bg); border:1px solid var(--border); border-radius:4px; padding:1.4rem 1.5rem; transition:border-color .3s; }
+    .pub-item:hover { border-color:var(--teal); }
+    .pub-year { font-family:var(--font-mono); font-size:.76rem; color:var(--teal); letter-spacing:.1em; padding-top:.25rem; }
+    .pub-title { font-family:var(--font-serif); font-size:1.1rem; line-height:1.35; margin-bottom:.35rem; color:var(--text); }
+    .pub-venue { font-size:.82rem; color:var(--text-muted); margin-bottom:.7rem; }
 
     /* ── SKILLS ── */
     #skills { border-top: 1px solid var(--border); }
@@ -301,7 +311,7 @@
     <li><a href="#experience">Experience</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#differential">Differential</a></li>
-    <li><a href="#advocacy">NGO</a></li>
+    <li><a href="#advocacy">D3S</a></li>
     <li><a href="#awards">Awards</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -310,7 +320,7 @@
 <!-- ── HERO ── -->
 <div id="hero">
   <div class="hero-text">
-    <p class="eyebrow">Data Scientist · London, UK</p>
+    <p class="eyebrow">Technologist · Data Scientist · London, UK</p>
     <h1>Phirtia<br/><em>Silva</em></h1>
     <p class="tagline">"Using data as a tool for social justice and evidence-based change."</p>
     <div class="hero-ctas">
@@ -416,9 +426,15 @@
         </div>
       </div>
       <div class="stack-section">
-        <h5>Research Methods</h5>
+        <h5>Research Methods &amp; Social Science</h5>
         <div class="tags">
-          <span class="tag tag-muted">Ethnography</span><span class="tag tag-muted">Home-based Interviews</span><span class="tag tag-muted">Fieldwork in Vulnerable Contexts</span><span class="tag tag-muted">Survey Design</span><span class="tag tag-muted">Causal Inference</span><span class="tag tag-muted">Econometrics</span><span class="tag tag-muted">Policy Analysis</span><span class="tag tag-muted">SPSS</span>
+          <span class="tag tag-muted">Ethnography</span><span class="tag tag-muted">Home-based Interviews</span><span class="tag tag-muted">Fieldwork in Vulnerable Contexts</span><span class="tag tag-muted">Survey Design</span><span class="tag tag-muted">Causal Inference</span><span class="tag tag-muted">Econometrics</span><span class="tag tag-muted">Policy Analysis</span><span class="tag tag-muted">SPSS</span><span class="tag tag-muted">Political Science</span><span class="tag tag-muted">Economics</span><span class="tag tag-muted">Statistics</span><span class="tag tag-muted">Welfare Analysis</span><span class="tag tag-muted">Human Rights</span>
+        </div>
+      </div>
+      <div class="stack-section">
+        <h5>Technology Background</h5>
+        <div class="tags">
+          <span class="tag tag-teal">Algorithms</span><span class="tag tag-teal">Agents</span><span class="tag tag-teal">Prompt Engineering</span><span class="tag tag-teal">Automation</span><span class="tag tag-teal">Distributed Computing</span><span class="tag tag-teal">Cloud Computing</span><span class="tag tag-teal">Privacy Policies</span><span class="tag tag-teal">International Tech Stack</span>
         </div>
       </div>
     </div>
@@ -434,10 +450,14 @@
   <h2>Background &amp; Education</h2>
   <div class="about-grid">
     <div class="about-left reveal">
-      <p>I am a Data Scientist who combines rigorous modelling, interdisciplinary methodologies, and deep contextual understanding of policy and social development. After 8 years in applied research, I have built machine learning models, geospatial analyses, production data pipelines, and evidence-based reports for governments, NGOs, and global research firms across Brazil, Latin America, and the UK.</p>
+      <p>I am a technologist and data scientist who combines rigorous modelling, interdisciplinary methodologies, and deep contextual understanding of policy and social development. After 8 years in applied research, I have built machine learning models, geospatial analyses, production data pipelines, and evidence-based reports for governments, NGOs, and global research firms across Brazil, Latin America, and the UK.</p>
       <p>My path, from ethnographic fieldwork in Brazilian favelas and refugee communities, through electoral survey coordination, to building production ML systems in London, shapes everything about how I approach data: with technical rigour and human proximity in equal measure.</p>
       <div class="quote-block">
         <p>"Using data as a tool for social justice and evidence-based change."</p>
+      </div>
+      <p class="section-label" style="margin-top:2.5rem;margin-bottom:1rem;">Outside Work</p>
+      <div class="tags">
+        <span class="tag tag-muted">Cycling</span><span class="tag tag-muted">Karate Shotokan · purple belt</span><span class="tag tag-muted">Writing</span><span class="tag tag-muted">Painting</span>
       </div>
     </div>
     <div class="reveal">
@@ -448,7 +468,7 @@
           <div class="edu-info">
             <div class="deg">MPA · Data Science for Public Policy</div>
             <div class="school">London School of Economics</div>
-            <div class="years">2025 – 2027</div>
+            <div class="years">2025 – 2027 · in progress</div>
           </div>
         </li>
         <li>
@@ -456,15 +476,15 @@
           <div class="edu-info">
             <div class="deg">MBA · Data Science &amp; Analytics</div>
             <div class="school">Universidade de São Paulo (USP)</div>
-            <div class="years">2023 – 2025</div>
+            <div class="years">2023 – 2025 · grade 8.7</div>
           </div>
         </li>
         <li>
           <div class="edu-dot"></div>
           <div class="edu-info">
-            <div class="deg">BSc · Social Science</div>
+            <div class="deg">Bachelor · Social Science</div>
             <div class="school">Universidade de São Paulo (USP)</div>
-            <div class="years">2017 – 2021</div>
+            <div class="years">2017 – 2021 · grade 8.6</div>
           </div>
         </li>
         <li>
@@ -520,10 +540,11 @@
         <div class="exp-loc">London, UK</div>
       </div>
       <div class="exp-content">
-        <div class="exp-title">Data Scientist</div>
-        <p>Building production-grade ML and data engineering systems. Core work includes cluster analysis with K-Means, K-Modes, and K-Prototypes; binary and multinomial logistic models with statsmodels and scikit-learn; end-to-end NLP classification pipelines on large web-scraped corpora with automated feedback loops, metrics, and retraining cycles. Integrates TensorFlow (Transformers, embeddings, vectorisation) and multi-API workflows connecting GitHub, large databases, and LLMs for full end-to-end ML pipelines. Payroll prediction and job market benchmarking for the UK.</p>
+        <div class="exp-title">Lead Data Scientist<span class="role-dates">May 2026 – Present</span></div>
+        <div class="exp-context">Joined as Data Scientist in Nov 2025.</div>
+        <p>Leads the consultancy's Data Science function and mentors Data Science interns. Designs and deploys end-to-end machine learning solutions, from data acquisition to deployment. Core work includes cluster analysis with K-Means, K-Modes, and K-Prototypes; binary and multinomial models with statsmodels and scikit-learn; and large-scale NLP pipelines on web-scraped data with feedback loops, metrics, and automation. Applies TensorFlow (Transformers, embeddings, vectorisation) and integrates APIs across GitHub, databases, and ChatGPT. Applied to payroll prediction and job market benchmarking for the UK.</p>
         <div class="exp-tags tags">
-          <span class="tag tag-teal">Python</span><span class="tag tag-teal">scikit-learn</span><span class="tag tag-teal">TensorFlow</span><span class="tag tag-teal">NLP</span><span class="tag tag-teal">Transformers</span><span class="tag tag-gold">Supabase</span><span class="tag tag-gold">PostgreSQL</span><span class="tag tag-gold">GitHub Actions</span><span class="tag tag-gold">CI/CD</span><span class="tag tag-gold">LLM Ops</span>
+          <span class="tag tag-teal">Python</span><span class="tag tag-teal">scikit-learn</span><span class="tag tag-teal">TensorFlow</span><span class="tag tag-teal">NLP</span><span class="tag tag-teal">Transformers</span><span class="tag tag-gold">Supabase</span><span class="tag tag-gold">PostgreSQL</span><span class="tag tag-gold">GitHub Actions</span><span class="tag tag-gold">CI/CD</span><span class="tag tag-gold">LLM Ops</span><span class="tag tag-gold">Team Leadership</span><span class="tag tag-gold">Mentoring</span>
         </div>
       </div>
     </div>
@@ -547,18 +568,20 @@
     <div class="exp-item reveal">
       <div class="exp-meta">
         <div class="exp-period">Mar 2024 – Present</div>
-        <div class="exp-org">D3S Consultancy</div>
+        <div class="exp-org">D3S Intelligence</div>
         <div class="exp-loc">São Paulo, Brazil (remote)</div>
       </div>
       <div class="exp-content">
-        <div class="exp-title">Data Scientist &amp; Founder</div>
-        <p>Founded and leads Brazil's first data consultancy dedicated to social protection NGOs. Runs high-quality programme analysis, policy analysis advocacy, and data science modelling for organisations without internal data capacity. Designed the analytics infrastructure, volunteer training programme, and the Global South Women in STEM Network launched in 2026.</p>
+        <div class="exp-title">Founder &amp; Lead Technologist</div>
+        <div class="exp-context">Started as a digital inclusion NGO in Brazil and became a social enterprise producing social technology to help communities.</div>
+        <p>Develops social technologies for community impact and social development, and leads institutional relationships and funding. Products include the NeuroAnchor app.</p>
+        <div class="exp-title second">Founder &amp; Project Manager</div>
+        <p>Coordinates the organisation's programmes, working with social organisations and stakeholders to promote awareness of digital transformation. Runs and supervises policy analysis, data science models, geospatial analysis, and monitoring and evaluation. Designed the analytics infrastructure, the volunteer training programme, and the Global South Women in STEM Network launched in 2026.</p>
         <div class="exp-tags tags">
-          <span class="tag tag-teal">Python</span><span class="tag tag-teal">Geospatial</span><span class="tag tag-teal">ML</span><span class="tag tag-gold">Social Impact</span><span class="tag tag-gold">NGO Consulting</span>
+          <span class="tag tag-teal">Python</span><span class="tag tag-teal">Geospatial</span><span class="tag tag-teal">ML</span><span class="tag tag-teal">M&amp;E</span><span class="tag tag-gold">Social Technology</span><span class="tag tag-gold">Social Impact</span><span class="tag tag-gold">NGO Consulting</span>
         </div>
       </div>
     </div>
-
     <div class="exp-item reveal">
       <div class="exp-meta">
         <div class="exp-period">Jul 2023 – Jul 2024</div>
@@ -566,7 +589,7 @@
         <div class="exp-loc">São Paulo, Brazil</div>
       </div>
       <div class="exp-content">
-        <div class="exp-title">Data Specialist, Human Rights</div>
+        <div class="exp-title">Public Policy Data Scientist</div>
         <p>Analysed data on human rights violations across São Paulo's public services. Conducted fieldwork in victim-facing services, producing statistical models, geospatial analyses, indicators, and technical reports for policymakers on gender violence, trafficking, and social vulnerability. Developed an integrated data collection and automated analytics system covering 5 public services with over 1 million attendances per month.</p>
         <div class="exp-tags tags">
           <span class="tag tag-teal">QGIS</span><span class="tag tag-teal">Python</span><span class="tag tag-teal">R</span><span class="tag tag-gold">Fieldwork</span><span class="tag tag-gold">Human Rights</span><span class="tag tag-gold">Policy Reports</span>
@@ -577,33 +600,49 @@
     <div class="exp-item reveal">
       <div class="exp-meta">
         <div class="exp-period">Nov 2021 – Jun 2023</div>
-        <div class="exp-org">H2R Market Research</div>
+        <div class="exp-org">Land, Work and Citizenship Institute</div>
+        <div class="exp-loc">Brazil · NGO</div>
+      </div>
+      <div class="exp-content">
+        <div class="exp-title">Human Rights Research Coordinator</div>
+        <p>Coordinated qualitative and quantitative data analysis to produce reports and content for the general public and criminal justice stakeholders, focused on protecting migrant women's rights in the prison system and preventing human trafficking linked to forced criminality. Conducted in-depth interviews with human trafficking victims and analysed attendance narratives, conversation circles, documents, and lawsuits. Engaged organisations, partners, agents, and institutions in advocacy efforts.</p>
+        <div class="exp-tags tags">
+          <span class="tag tag-teal">Mixed Methods</span><span class="tag tag-teal">Qualitative Analysis</span><span class="tag tag-teal">In-depth Interviews</span><span class="tag tag-gold">Human Rights</span><span class="tag tag-gold">Advocacy</span><span class="tag tag-gold">Anti-trafficking</span>
+        </div>
+      </div>
+    </div>
+    <div class="exp-item reveal">
+      <div class="exp-meta">
+        <div class="exp-period">Apr 2019 – Nov 2020</div>
+        <div class="exp-org">Datafolha Research Institute</div>
         <div class="exp-loc">São Paulo, Brazil</div>
       </div>
       <div class="exp-content">
-        <div class="exp-title">Senior Data Analyst</div>
-        <p>Planned and coordinated quantitative and qualitative research including questionnaire design, tabulations, and indices. Data analysis and client dialogue across UX, CX, BI, and focus group methodologies. Research topics included water use in Rio de Janeiro's favelas, electric vehicles, and ESG/LSO indicators.</p>
+        <div class="exp-title">Data Analyst Intern</div>
+        <div class="exp-context">One of Brazil's most prestigious research institutes, founded in 1983.</div>
+        <p>Assisted in reading and interpreting data on topics such as inclusive education, the transgender population, and user experiences. Produced reports, graphs, tabulations, questionnaires, and tables, and collected secondary data.</p>
         <div class="exp-tags tags">
-          <span class="tag tag-teal">SPSS</span><span class="tag tag-teal">Excel</span><span class="tag tag-teal">Qualitative</span><span class="tag tag-muted">CX / UX</span><span class="tag tag-muted">ESG</span>
+          <span class="tag tag-teal">Tabulation</span><span class="tag tag-teal">Questionnaires</span><span class="tag tag-teal">Reporting</span><span class="tag tag-muted">Survey Research</span>
         </div>
       </div>
     </div>
 
     <div class="exp-item reveal">
       <div class="exp-meta">
-        <div class="exp-period">Apr 2018 – Oct 2021</div>
+        <div class="exp-period">Apr 2018 – Apr 2019</div>
         <div class="exp-org">Social Research Laboratory · USP</div>
         <div class="exp-loc">São Paulo, Brazil</div>
       </div>
       <div class="exp-content">
-        <div class="exp-title">Scholarship Researcher &amp; Survey Coordinator</div>
-        <p>Conducted a public opinion survey on Brazil's national political landscape and 2018 presidential elections. Designed field procedures and instruments, administered home-based questionnaires, built databases, and coded open-ended responses in SPSS. Coordinated student groups in field research across two electoral survey workshops; trained students in fieldwork methodology and produced maps, questionnaires, and answer cards.</p>
+        <div class="exp-title">Scholarship Researcher<span class="role-dates">Apr 2018 – Apr 2019</span></div>
+        <p>Conducted a public opinion survey on Brazil's national political landscape and the 2018 presidential elections. Produced questionnaires, defined field procedures and instruments, administered home-based questionnaires, assembled databases, processed data in SPSS, and coded open-ended responses.</p>
+        <div class="exp-title second">Coordinator, First and Second Electoral Survey Workshops<span class="role-dates">Apr 2018 – Oct 2018</span></div>
+        <p>Coordinated student groups in home-based field research; produced maps, questionnaires, and answer cards; distributed and collected field materials; and trained students.</p>
         <div class="exp-tags tags">
           <span class="tag tag-teal">Field Research</span><span class="tag tag-teal">Survey Design</span><span class="tag tag-teal">SPSS</span><span class="tag tag-gold">Team Coordination</span>
         </div>
       </div>
     </div>
-
   </div>
 
   <!-- Academic & Field -->
@@ -780,6 +819,7 @@
         <span class="tag tag-teal">Flutter</span><span class="tag tag-teal">Dart</span><span class="tag tag-teal">Firebase</span><span class="tag tag-gold">Codemagic CI/CD</span><span class="tag tag-gold">App Store</span><span class="tag tag-gold">Google Play</span>
       </div>
       <a href="https://github.com/Phirtia/focus_break" target="_blank" rel="noopener" class="proj-link">View on GitHub →</a>
+      <a href="https://www.d3sintelligence.com" target="_blank" rel="noopener" class="proj-link" style="margin-left:1.25rem;">NeuroAnchor at D3S Intelligence →</a>
     </div>
   </div>
 
@@ -822,7 +862,7 @@
     <div class="diff-card reveal">
       <div class="diff-icon">🚀</div>
       <h4>Builder &amp; Founder Mindset</h4>
-      <p>I founded D3S Consultoria from scratch, designing its analytics infrastructure, volunteer programme, and global network. I know what it takes to ship, sustain, and scale an organisation alongside a full-time research career.</p>
+      <p>I founded D3S Intelligence from scratch, designing its analytics infrastructure, volunteer programme, and global network. I know what it takes to ship, sustain, and scale an organisation alongside a full-time research career.</p>
     </div>
   </div>
 </section>
@@ -832,13 +872,13 @@
 <!-- ── ADVOCACY ── -->
 <section id="advocacy">
   <p class="section-label">Data Advocacy</p>
-  <h2>D3S Consultoria</h2>
+  <h2>D3S Intelligence</h2>
 
   <div class="advocacy-wrap">
     <div class="advocacy-text reveal">
-      <p>D3S Consultoria is a Brazilian nonprofit I founded that provides free data analytics consulting, training, and technical products to NGOs that lack data expertise. Since 2024 we have impacted 25 organisations and indirectly reached over 35,000 people in vulnerable situations.</p>
+      <p>D3S Intelligence is a Brazilian social enterprise I founded. It started as a digital inclusion NGO and now produces social technology, such as the NeuroAnchor app, alongside data analytics consulting and training for NGOs that lack data expertise. Since 2024 we have impacted 25 organisations and indirectly reached over 35,000 people in vulnerable situations.</p>
       <p>The organisation runs a volunteer programme to increase women's presence in STEM. In early 2026 we launched the <strong>Global South Women in STEM (GSW-STEM) Network</strong>, connecting female tech leaders from Brazil, South Africa, India, Ethiopia, Cameroon, and beyond to advance technological development and female leadership across the Global South.</p>
-      <a href="https://www.d3sconsultoria.com.br" target="_blank" rel="noopener" class="proj-link" style="margin-top:.5rem;display:inline-block;">Visit D3S Consultoria →</a>
+      <a href="https://www.d3sintelligence.com" target="_blank" rel="noopener" class="proj-link" style="margin-top:.5rem;display:inline-block;">Visit D3S Intelligence →</a>
       <div class="impact-grid">
         <div class="impact-num"><span class="big">25</span><span class="desc">Organizations<br/>Impacted</span></div>
         <div class="impact-num"><span class="big">35K+</span><span class="desc">People in<br/>Vulnerable Situations</span></div>
@@ -848,7 +888,7 @@
     </div>
     <div class="advocacy-img reveal">
       <!-- src="assets/d3s-team.png" -->
-      <img src="assets/d3s-team.png" alt="D3S Consultoria team" />
+      <img src="assets/d3s-team.png" alt="D3S Intelligence team" />
     </div>
   </div>
 </section>
@@ -897,6 +937,28 @@
       <p>Coordinated leisure and integration activities for immigrant and refugee communities in São Paulo.</p>
     </div>
   </div>
+
+  <div style="margin-top:4rem;">
+    <p class="section-label" style="margin-bottom:2rem;">Publications</p>
+    <ul class="pub-list">
+      <li class="pub-item reveal">
+        <div class="pub-year">2025</div>
+        <div>
+          <div class="pub-title">Machine learning and human rights: predictive model for combating violence against women in Brazil</div>
+          <div class="pub-venue">SSRN</div>
+          <a href="http://dx.doi.org/10.2139/ssrn.5130866" target="_blank" rel="noopener" class="proj-link">Read on SSRN →</a>
+        </div>
+      </li>
+      <li class="pub-item reveal">
+        <div class="pub-year">2021</div>
+        <div>
+          <div class="pub-title">Ethnographic notes on humanitarian management of the black refuge in the city of São Paulo</div>
+          <div class="pub-venue">Revista de Antropologia da UFSCar</div>
+          <a href="https://doi.org/10.52426/rau.v13i1.369" target="_blank" rel="noopener" class="proj-link">Read the article →</a>
+        </div>
+      </li>
+    </ul>
+  </div>
 </section>
 
 <div class="divider"></div>
@@ -911,7 +973,7 @@
     <a href="mailto:p.rodrigues-da-silva@lse.ac.uk" class="contact-item"><span>✉</span> p.rodrigues-da-silva@lse.ac.uk</a>
     <a href="https://www.linkedin.com/in/phirtia-silva-58953117b" target="_blank" rel="noopener" class="contact-item"><span>in</span> LinkedIn</a>
     <a href="https://github.com/Phirtia/Data-Science-Scripts" target="_blank" rel="noopener" class="contact-item"><span>⌥</span> GitHub</a>
-    <a href="https://www.d3sconsultoria.com.br" target="_blank" rel="noopener" class="contact-item"><span>🌐</span> d3sconsultoria.com.br</a>
+    <a href="https://www.d3sintelligence.com" target="_blank" rel="noopener" class="contact-item"><span>🌐</span> d3sintelligence.com</a>
     <a href="http://dx.doi.org/10.2139/ssrn.5130866" target="_blank" rel="noopener" class="contact-item"><span>📄</span> SSRN Publication</a>
   </div>
 </section>
@@ -919,7 +981,7 @@
 
 
 <footer>
-  <span>Phirtia Silva</span> · Data Scientist · London, UK · 2026
+  <span>Phirtia Silva</span> · Technologist · Data Scientist · London, UK · 2026
 </footer>
 
 <script>
